@@ -121,7 +121,7 @@ class _Onboarding01PageState extends State<Onboarding01Page>
                         ),
                         padding: const EdgeInsets.all(8),
                           child: Image.asset(
-                            'assets/images/biswo_logo.png',
+                            'assets/icons/biswobanglalogo.png',
                             fit: BoxFit.cover,
                           )
                       ),
