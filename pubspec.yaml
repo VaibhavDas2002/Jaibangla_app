@@ -10,6 +10,7 @@ environment:
 dependencies:
   flutter:
     sdk: flutter
+  google_fonts: ^6.2.1
 
   cupertino_icons: ^1.0.8
   # ---------- State Management ----------
@@ -79,7 +80,8 @@ flutter_native_splash:
 
 
 
-assets:
-  - icons/biswobanglalogo.png
-  - icons/jai_bangla_app_logo.png
-  - splash/app_splash_1.png
+  assets:
+    - assets/icons/
+    - assets/splash/
+    - assets/images/
+    - assets/images/biswologo.png
