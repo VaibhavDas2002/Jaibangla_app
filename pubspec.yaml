@@ -49,6 +49,7 @@ dependencies:
   # ---------- Utilities ----------
   logger: ^2.4.0
   encrypt: ^5.0.3
+  shadcn_ui: ^0.0.0
 
 dev_dependencies:
   flutter_test:
